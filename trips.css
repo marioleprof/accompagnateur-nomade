@@ -9,6 +9,20 @@
   object-position: center;
 }
 
+.route-ae {
+  background: #f3eee6;
+}
+
+.route-ae::after {
+  content: "D" / "";
+}
+
+@media (720px < width < 1050px) {
+  .route-ae {
+    grid-column: 1 / -1;
+  }
+}
+
 @media (min-width: 1050px) {
   .trips-heading,
   .trip-grid,
@@ -17,7 +31,8 @@
     margin-inline: auto;
   }
 
-  .trip-grid {
+  .trip-grid,
+  .route-columns {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
