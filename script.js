@@ -1,4 +1,5 @@
 const photos = [
+  {file:"IMG_8566.jpg",type:"group",period:"Date et lieu non indiqués",caption:"Voyage de groupe · Devant un pavillon",alt:"Deux voyageurs posent devant un pavillon à plusieurs étages"},
   {file:"IMG_8488.jpg",type:"group",period:"10–19 mai 2011",caption:"Croisière de groupe · Norwegian Jewel",alt:"Groupe de voyageurs devant le paquebot Norwegian Jewel"},
   {file:"IMG_8490.jpg",type:"group",period:"9–19 mai 2012",caption:"Croisière de groupe · Explorer of the Seas",alt:"Groupe de voyageurs devant le paquebot Explorer of the Seas"},
   {file:"IMG_8491.jpg",type:"group",period:"30 avril–9 mai 2013",caption:"Croisière · Carnival Splendor",alt:"Groupe de voyageurs devant le Carnival Splendor"},

@@ -18,7 +18,7 @@ Le formulaire crée un message `mailto:` adressé à `mandevillemario@videotron.
 
 ## Contenus
 
-La galerie comprend les 29 photographies remises dans `photoMario/` et `photoGroupe/`. Les informations de date et de lieu reposent sur les inscriptions dans les images et les indices visuels. Les métadonnées consultées indiquaient la date du 3 décembre 2026, sans coordonnées GPS; les lieux non certains sont marqués comme déduits ou à confirmer.
+La galerie comprend les 29 photographies remises dans `photoMario/` et `photoGroupe/`, ainsi que les photos ajoutées par la suite. Les informations de date et de lieu reposent sur les inscriptions dans les images et les indices visuels. Les métadonnées des 29 fichiers d’origine indiquaient la date du 3 décembre 2026, sans coordonnées GPS. Les lieux non certains sont marqués comme déduits ou à confirmer.
 
 Les voyages à venir sont présentés comme des départs annoncés par les brochures. Les prix, disponibilités et conditions peuvent changer. La documentation ne confirme pas que Mario accompagnera personnellement ces départs.
 # accompagnateur-nomade
