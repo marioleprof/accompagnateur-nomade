@@ -65,6 +65,7 @@ document.querySelectorAll("[data-trip]").forEach(link => link.addEventListener("
   const select = document.querySelector("#sujet");
   if (link.dataset.trip.startsWith("Sri Lanka")) select.value = "Sri Lanka";
   if (link.dataset.trip.startsWith("Irlande")) select.value = "Irlande";
+  if (link.dataset.trip.startsWith("Dubaï")) select.value = "Dubaï";
 }));
 
 document.querySelector("#contact-form").addEventListener("submit", event => {

@@ -1,1 +1,38 @@
 .trip-details{margin:.1rem 0 1rem;font-size:.82rem;color:#526360}.trip-details summary{cursor:pointer;color:var(--green);font-size:.78rem;font-weight:700;padding:.45rem 0}.trip-details p{margin:.45rem 0;line-height:1.5}.trip-details[open]{padding:.1rem .7rem .45rem;border-left:2px solid var(--lime);background:#f5f7ef}
+
+.trip-photo {
+  background: var(--paper);
+}
+
+.trip-card .trip-photo img {
+  object-fit: contain;
+  object-position: center;
+}
+
+@media (min-width: 1050px) {
+  .trips-heading,
+  .trip-grid,
+  .trip-disclaimer {
+    max-width: 84rem;
+    margin-inline: auto;
+  }
+
+  .trip-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .trip-card {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: clamp(240px, 25vw, 360px) 1fr;
+  }
+
+  .trip-content {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .trip-content .button {
+    align-self: flex-start;
+    margin-top: auto;
+  }
+}
