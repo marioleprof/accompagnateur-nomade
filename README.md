@@ -14,7 +14,9 @@ Le dossier n’était pas relié à un dépôt GitHub et aucune session GitHub n
 
 ## Contact
 
-Le formulaire crée un message `mailto:` adressé à `mandevillemario@videotron.ca`. Il ouvre le logiciel de courriel du visiteur et ne transmet aucune donnée depuis le site.
+Le formulaire de contact transmet les demandes à `mandevillemario@videotron.ca` via [FormSubmit](https://formsubmit.co/). Le service affiche sa propre page de confirmation après l’envoi.
+
+Après la mise en ligne, envoyer une demande de test depuis le site. Mario recevra un courriel de FormSubmit dans lequel il devra cliquer sur le lien d’activation. Vérifier ensuite qu’une nouvelle demande arrive dans sa boîte de réception et que « Répondre » utilise l’adresse saisie dans le formulaire.
 
 ## Contenus
 

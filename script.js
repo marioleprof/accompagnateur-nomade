@@ -70,9 +70,6 @@ document.querySelectorAll("[data-trip]").forEach(link => link.addEventListener("
 }));
 
 document.querySelector("#contact-form").addEventListener("submit", event => {
-  event.preventDefault();
-  const data = new FormData(event.currentTarget);
-  const subject = encodeURIComponent(`Demande d’information — ${data.get("sujet")}`);
-  const body = encodeURIComponent(`Bonjour Mario,\n\nJe m’appelle ${data.get("nom")} et mon adresse courriel est ${data.get("courriel")} .\n\n${data.get("message") || "J’aimerais recevoir plus d’information."}\n\nMerci!`);
-  window.location.href = `mailto:mandevillemario@videotron.ca?subject=${subject}&body=${body}`;
+  const fields = event.currentTarget.elements;
+  fields.namedItem("_subject").value = `Demande d’information — ${fields.namedItem("sujet").value}`;
 });
