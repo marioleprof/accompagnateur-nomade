@@ -69,7 +69,44 @@ document.querySelectorAll("[data-trip]").forEach(link => link.addEventListener("
   if (link.dataset.trip.startsWith("Dubaï")) select.value = "Dubaï";
 }));
 
-document.querySelector("#contact-form").addEventListener("submit", event => {
-  const fields = event.currentTarget.elements;
-  fields.namedItem("_subject").value = `Demande d’information — ${fields.namedItem("sujet").value}`;
+const contactForm = document.querySelector("#contact-form");
+const contactSubmit = contactForm.querySelector(".submit-button");
+const contactStatus = document.querySelector("#contact-status");
+
+contactForm.addEventListener("submit", async event => {
+  event.preventDefault();
+  if (contactSubmit.disabled) return;
+
+  const data = new FormData(contactForm);
+  if (!data.get("access_key").trim()) {
+    contactStatus.textContent = "Le formulaire est temporairement indisponible. Vous pouvez joindre Mario par courriel ci-dessous.";
+    return;
+  }
+
+  data.set("subject", `Demande d’information — ${data.get("sujet")}`);
+  contactSubmit.disabled = true;
+  contactStatus.textContent = "Envoi en cours…";
+
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), 15000);
+  try {
+    const response = await fetch(contactForm.action, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Accept: "application/json" },
+      body: JSON.stringify(Object.fromEntries(data)),
+      signal: controller.signal
+    });
+    const result = await response.json();
+    if (!response.ok || result.success !== true) {
+      throw new Error("Le service a refusé la demande.");
+    }
+
+    contactForm.reset();
+    contactStatus.textContent = "Merci! Votre demande a été envoyée à Mario.";
+  } catch {
+    contactStatus.textContent = "L’envoi n’a pas pu être confirmé. Vous pouvez réessayer ou joindre Mario par courriel ci-dessous.";
+  } finally {
+    clearTimeout(timeout);
+    contactSubmit.disabled = false;
+  }
 });

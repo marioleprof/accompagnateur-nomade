@@ -11,7 +11,7 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="trips.css">
-  <script src="script.js?v=2" defer></script>
+  <script src="script.js?v=3" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#contenu">Aller au contenu</a>
@@ -167,14 +167,16 @@
     <section class="contact" id="contact">
       <div class="contact-art" aria-hidden="true"><span class="orbit orbit-one"></span><span class="orbit orbit-two"></span><span class="contact-star">✳</span></div>
       <div class="contact-copy"><div class="section-label light-label"><span>05</span> On en parle?</div><h2>La prochaine histoire<br>commence par un mot.</h2><p>Vous souhaitez obtenir des détails sur un départ ou discuter d’un projet de voyage de groupe? Envoyez une demande à Mario.</p></div>
-      <form id="contact-form" class="contact-form" action="https://formsubmit.co/840fb1e013f8fffc6e7ba5602fe12ce4" method="post">
+      <form id="contact-form" class="contact-form" action="https://api.web3forms.com/submit" method="post">
         <label for="nom">Votre nom</label><input id="nom" name="nom" autocomplete="name" required placeholder="Comment vous appelez-vous?">
         <label for="courriel">Votre courriel</label><input id="courriel" name="email" type="email" autocomplete="email" required placeholder="vous@exemple.ca">
         <label for="sujet">Le sujet de votre demande</label><select id="sujet" name="sujet"><option value="Information générale">Information générale</option><option value="Sri Lanka">Sri Lanka</option><option value="Irlande">Irlande</option><option value="Dubaï">Dubaï</option><option value="Accompagnement de groupe">Accompagnement de groupe</option><option value="Autre projet de voyage">Autre projet de voyage</option></select>
         <label for="message">Votre message</label><textarea id="message" name="message" rows="3" placeholder="Quelques mots sur ce que vous aimeriez savoir…"></textarea>
-        <input type="hidden" name="_subject" value="Demande d’information — L’accompagnateur nomade">
+        <input type="hidden" name="access_key" value="91bc35d4-8028-4daa-84c7-b432c958ac16">
+        <input type="hidden" name="subject" value="Demande d’information — L’accompagnateur nomade">
+        <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" hidden>
         <button class="button button-light submit-button" type="submit">Envoyer ma demande</button>
-        <p class="form-note">FormSubmit transmet votre demande à Mario.</p>
+        <p id="contact-status" class="form-note" role="status"></p>
       </form>
       <div class="contact-footer"><a href="mailto:marioleprof@gmail.com">marioleprof@gmail.com</a><span>Sorel-Tracy, Québec</span></div>
     </section>

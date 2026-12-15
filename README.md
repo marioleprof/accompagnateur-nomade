@@ -14,9 +14,11 @@ Le dossier n’était pas relié à un dépôt GitHub et aucune session GitHub n
 
 ## Contact
 
-Le formulaire de contact transmet les demandes à `mandevillemario@videotron.ca` via [FormSubmit](https://formsubmit.co/). Le service affiche sa propre page de confirmation après l’envoi.
+Le formulaire de contact utilise [Web3Forms](https://web3forms.com/) pour transmettre les demandes à `marioleprof@gmail.com`. Le forfait gratuit comprend 250 demandes par mois. Le formulaire affiche la confirmation sur la page après l’acceptation de la demande par le service.
 
-Après la mise en ligne, envoyer une demande de test depuis le site. Mario recevra un courriel de FormSubmit dans lequel il devra cliquer sur le lien d’activation. Vérifier ensuite qu’une nouvelle demande arrive dans sa boîte de réception et que « Répondre » utilise l’adresse saisie dans le formulaire.
+1. Créer le formulaire dans [Web3Forms](https://app.web3forms.com/) et vérifier l’adresse `marioleprof@gmail.com`.
+2. Avant de publier, coller la clé publique du formulaire dans l’attribut `value` du champ `access_key` dans `index.html`.
+3. Après la mise en ligne, envoyer une demande de test. Vérifier qu’elle arrive dans la boîte de réception de Mario, avec le sujet choisi, et que « Répondre » utilise l’adresse du visiteur.
 
 ## Contenus
 
